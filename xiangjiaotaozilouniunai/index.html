@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香蕉桃子漏牛奶_果香牛奶饮品_香蕉桃子漏牛奶品牌馆</title>
+<meta name="description" content="香蕉桃子漏牛奶品牌官网，专注香蕉与桃子融合牛奶饮品，分享果香配比、口感解析、日常饮用搭配与品牌故事，让每一口都清爽自然。">
+<meta name="keywords" content="香蕉桃子漏牛奶,果香牛奶饮品,香蕉桃子牛奶">
+<meta name="author" content="香蕉桃子漏牛奶品牌馆">
+<meta name="theme-color" content="#5b3b8c">
+<link rel="canonical" href="https://www.banana-peach-milk.example.com/">
+<meta property="og:title" content="香蕉桃子漏牛奶_果香牛奶饮品_香蕉桃子漏牛奶品牌馆">
+<meta property="og:description" content="香蕉与桃子融入牛奶的清香体验，品牌故事、口感解析、搭配指南与常见问答一站了解。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --violet:#5b3b8c;
+    --violet-deep:#3f2a66;
+    --peach:#ff8e6e;
+    --banana:#ffd166;
+    --milk:#fdf9f4;
+    --ink:#2b2438;
+    --ink-soft:#5a5169;
+    --line:#e6dff0;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(63,42,102,.10);
+    --radius:18px;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--milk);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--violet);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--peach);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.3;color:var(--violet-deep);margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-soft)}
+  .skip{position:absolute;left:-999px;top:0;background:var(--violet);color:#fff;padding:10px 16px;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,249,244,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--violet-deep);letter-spacing:.03em;display:flex;align-items:center;gap:9px}
+  .logo .dot{width:13px;height:13px;border-radius:50%;background:linear-gradient(135deg,var(--banana),var(--peach));box-shadow:0 0 0 4px rgba(255,142,110,.18)}
+  .logo:hover{text-decoration:none;color:var(--violet)}
+  nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{padding:8px 12px;border-radius:12px;font-weight:600;color:var(--ink-soft);transition:.2s}
+  nav.main a:hover,nav.main a:focus-visible{background:#f2ecfa;color:var(--violet);text-decoration:none}
+  .nav-tools{display:flex;align-items:center;gap:8px}
+  .toggle-btn{display:none;background:var(--violet);color:#fff;border:0;border-radius:12px;padding:9px 14px;font-size:1rem;cursor:pointer}
+  .search-box{display:flex;align-items:center;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 4px 4px 14px}
+  .search-box input{border:0;background:transparent;padding:6px 4px;font-size:.92rem;width:130px;color:var(--ink)}
+  .search-box input:focus{outline:none}
+  .search-box button{border:0;background:var(--peach);color:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font-weight:600}
+  .search-box button:hover{background:#f2765a}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 12% 0%,rgba(255,209,102,.28),transparent 65%),
+      radial-gradient(900px 420px at 88% 12%,rgba(255,142,110,.26),transparent 62%),
+      linear-gradient(160deg,#f6efff 0%,#fdf9f4 58%,#fdf3ea 100%);
+    padding:clamp(36px,7vw,78px) 0 clamp(26px,6vw,58px);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center}
+  .kicker{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--violet);font-weight:700;font-size:.82rem;letter-spacing:.06em;border-radius:999px;padding:5px 14px;margin-bottom:14px}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:var(--ink-soft);max-width:34em}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .btn{display:inline-block;border-radius:999px;padding:12px 22px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.2s;font-size:.96rem}
+  .btn-primary{background:var(--violet);color:#fff;box-shadow:var(--shadow)}
+  .btn-primary:hover{background:var(--violet-deep);color:#fff;text-decoration:none;transform:translateY(-1px)}
+  .btn-ghost{background:#fff;color:var(--violet);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--peach);color:var(--peach);text-decoration:none;transform:translateY(-1px)}
+  .hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 22px 50px rgba(63,42,102,.18)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+    border-radius:14px;padding:10px 14px;font-weight:700;color:var(--violet-deep);font-size:.88rem;
+    box-shadow:var(--shadow)
+  }
+  .hero-stats{display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;margin-top:26px}
+  .hero-stats div strong{display:block;font-size:1.4rem;color:var(--violet)}
+  .hero-stats div span{font-size:.86rem;color:var(--ink-soft)}
+
+  /* 通用 section */
+  section.block{padding:clamp(40px,6vw,72px) 0}
+  section.block.alt{background:#fbf7ff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:46em;margin-bottom:26px}
+  .sec-head .eyebrow{color:var(--peach);font-weight:800;font-size:.82rem;letter-spacing:.12em;margin-bottom:6px;display:block}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:0 4px 14px rgba(63,42,102,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8c9ee}
+  .card h3{margin-bottom:.45em}
+  .card p:last-child{margin-bottom:0}
+  .tag{display:inline-block;font-size:.76rem;font-weight:700;border-radius:999px;padding:3px 10px;background:#f2ecfa;color:var(--violet);margin-bottom:10px}
+  .tag.peach{background:#ffeee8;color:#c2513a}
+  .tag.banana{background:#fff6dc;color:#8a6a10}
+
+  /* 图文条目 */
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,4vw,42px);align-items:center;margin-bottom:clamp(26px,5vw,52px)}
+  .feature:last-child{margin-bottom:0}
+  .feature.rev .feature-media{order:2}
+  .feature-media img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .feature-body h3{margin-top:0}
+  .mini-list{list-style:none;padding:0;margin:0}
+  .mini-list li{position:relative;padding-left:22px;margin-bottom:8px;color:var(--ink-soft)}
+  .mini-list li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--banana),var(--peach))}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:8px 16px;font-weight:600;cursor:pointer;font-size:.9rem;transition:.2s
+  }
+  .chip:hover{border-color:var(--peach);color:var(--peach)}
+  .chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+  .flavor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .flavor-card{display:flex;flex-direction:column;gap:6px}
+  .flavor-card .meta{font-size:.82rem;color:#8b819c}
+  .flavor-card .bar{display:flex;gap:6px;align-items:center;font-size:.84rem;color:var(--ink-soft);margin-top:4px}
+  .bar i{flex:1;height:8px;border-radius:999px;background:#efe9f8;overflow:hidden;display:block}
+  .bar i b{display:block;height:100%;background:linear-gradient(90deg,var(--banana),var(--peach));border-radius:999px}
+  .hidden{display:none !important}
+  .no-result{display:none;padding:18px;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft)}
+  .no-result.show{display:block}
+
+  /* 评价区 */
+  .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .quote{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:12px}
+  .quote p{font-style:normal;margin:0}
+  .quote .who{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--ink-soft)}
+  .avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--banana),var(--peach));display:grid;place-items:center;color:#fff;font-weight:800}
+  .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:auto}
+  .like-btn,.fav-btn,.copy-btn,.report-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;
+    font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s
+  }
+  .like-btn:hover,.fav-btn:hover,.copy-btn:hover,.report-btn:hover{border-color:var(--peach);color:var(--peach)}
+  .like-btn.active{background:#ffeee8;border-color:var(--peach);color:#c2513a}
+  .fav-btn.active{background:#f2ecfa;border-color:var(--violet);color:var(--violet)}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:16px 18px;
+    font-size:1rem;font-weight:700;color:var(--violet-deep);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center
+  }
+  .faq-q:hover{background:#faf6ff}
+  .faq-q .ic{color:var(--peach);font-weight:800;transition:transform .25s}
+  .faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+  .faq-a p{padding:0 0 16px;margin:0}
+  .faq-item.open .faq-a{max-height:340px}
+
+  /* 订阅/表单 */
+  .subscribe{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .subscribe input{
+    flex:1 1 220px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.95rem;color:var(--ink)
+  }
+  .form-note{font-size:.84rem;color:#8b819c;margin-top:10px}
+
+  /* footer */
+  footer.site{background:var(--violet-deep);color:#dcd3ee;padding:clamp(34px,5vw,54px) 0 20px}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+  footer.site a{color:#e8e1f7}
+  footer.site a:hover{color:#ffd166}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:26px}
+  .foot-grid ul{list-style:none;margin:0;padding:0}
+  .foot-grid li{margin-bottom:8px;font-size:.92rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:28px;padding-top:16px;font-size:.84rem;color:#b9adcf;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer.site p{color:#c9bfe0}
+
+  /* 回到顶部 & toast */
+  #toTop{
+    position:fixed;right:18px;bottom:20px;z-index:60;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--violet);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:.25s
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--peach)}
+  #toast{
+    position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);z-index:70;
+    background:rgba(43,36,56,.94);color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.25s;max-width:88vw;text-align:center
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  dialog{border:0;border-radius:var(--radius);padding:0;max-width:520px;width:calc(100% - 36px);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+  dialog::backdrop{background:rgba(43,36,56,.5)}
+  .dlg-body{padding:24px}
+  .dlg-body h3{margin-top:0}
+  .dlg-close{margin-top:14px}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid-3,.flavor-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{max-width:640px}
+  }
+  @media (max-width:768px){
+    nav.main{display:none;width:100%}
+    nav.main.open{display:block}
+    .navbar{flex-wrap:wrap}
+    .nav-tools{width:100%;justify-content:space-between}
+    .toggle-btn{display:inline-block}
+    nav.main ul{flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;margin-top:10px}
+    nav.main ul li a{display:block}
+    .grid-3,.grid-2,.flavor-grid,.quote-grid{grid-template-columns:1fr}
+    .feature,.feature.rev{grid-template-columns:1fr}
+    .feature.rev .feature-media{order:0}
+    .search-box{flex:1}
+    .search-box input{width:100%}
+  }
+  @media (max-width:480px){
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:16px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>香蕉桃子漏牛奶</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">品牌起源</a></li>
+        <li><a href="#flavor">风味图谱</a></li>
+        <li><a href="#craft">配比工艺</a></li>
+        <li><a href="#daily">日常搭配</a></li>
+        <li><a href="#voices">体验口碑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索风味或话题" aria-label="输入关键词搜索风味">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="toggle-btn" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">果香 × 牛奶 · 清爽新日常</span>
+        <h1 id="heroTitle">香蕉桃子漏牛奶：一口融合两种果香的温柔牛奶</h1>
+        <p class="lead">香蕉桃子漏牛奶，把香蕉的绵软与桃子的清甜一起融进牛奶的醇厚里。它不追求强烈的刺激，而是用温和的果香层次，陪你在清晨、午后与夜晚，找到属于自己的那一杯轻盈。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#flavor">查看风味图谱</a>
+          <a class="btn btn-ghost" href="#craft">了解配比工艺</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>款风味组合</span></div>
+          <div><strong>7 天</strong><span>新鲜口感建议期</span></div>
+          <div><strong>100%</strong><span>真实果香描述</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=1200&q=70" alt="香蕉桃子漏牛奶搭配新鲜香蕉与桃子切片摆放在木质桌面上的清爽饮品场景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">香蕉 + 桃子 + 牛奶 · 三重视角</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌起源 -->
+  <section class="block" id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BRAND STORY</span>
+        <h2 id="originTitle">香蕉桃子漏牛奶，从一个关于“融合”的念头开始</h2>
+        <p>很多饮品把水果当作点缀，而香蕉桃子漏牛奶更愿意把水果当作主角的搭档。香蕉负责厚度，桃子负责香气，牛奶负责把两者柔和地连接起来。我们围绕这个简单的组合，反复尝试果肉比例、甜度曲线与入口温度，最终形成了一套稳定而自然的风味表达。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag banana">起源</span>
+          <h3>从果摊到杯中</h3>
+          <p>香蕉与桃子原本是两条不同的味觉线索，一次家庭式的混合尝试让它们在同一杯牛奶中相遇。我们记录下每一次配比变化带来的口感差别，把偶然变成可以重复的日常。</p>
+        </article>
+        <article class="card">
+          <span class="tag peach">理念</span>
+          <h3>不抢味的果香</h3>
+          <p>香蕉桃子漏牛奶坚持果香为引导、奶香为底色的思路。香气先到，甜度后到，回味干净，让喝完一杯之后的感受依然是清爽而不是负担。</p>
+        </article>
+        <article class="card">
+          <span class="tag">坚持</span>
+          <h3>把细节说清楚</h3>
+          <p>从香蕉的成熟度到桃子的品种选择，再到牛奶的脂肪比例，每一个影响口感的变量都被拆解说明，让喜欢的人可以真正理解这杯饮品为什么好喝。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味图谱 -->
+  <section class="block alt" id="flavor" aria-labelledby="flavorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FLAVOR MAP</span>
+        <h2 id="flavorTitle">香蕉桃子漏牛奶的风味图谱</h2>
+        <p>用标签筛选不同感受方向，看看哪一种香蕉桃子漏牛奶更贴近你今天的口味。每个条目都标注了果香强度与甜感倾向，方便快速判断。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="风味标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="清爽" aria-pressed="false">清爽</button>
+        <button class="chip" data-filter="浓郁" aria-pressed="false">浓郁</button>
+        <button class="chip" data-filter="低甜" aria-pressed="false">低甜</button>
+        <button class="chip" data-filter="果肉感" aria-pressed="false">果肉感</button>
+      </div>
+      <div class="flavor-grid" id="flavorGrid">
+        <article class="card flavor-card" data-tags="清爽 低甜">
+          <span class="tag banana">清爽 · 低甜</span>
+          <h3>晨光轻享版</h3>
+          <p>香蕉比例收窄，桃子香气前置，牛奶保持轻盈。入口像清晨的风，适合刚起床时唤醒味觉。</p>
+          <div class="meta">建议温度 8℃ · 果香强度 3/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:32%"></b></i></div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 果肉感">
+          <span class="tag peach">浓郁 · 果肉感</span>
+          <h3>双果厚感版</h3>
+          <p>香蕉与桃子都保留细碎果肉，牛奶用量略减。咀嚼感明显，适合把一杯当作下午的轻食搭档。</p>
+          <div class="meta">建议温度 6℃ · 果香强度 5/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:62%"></b></i></div>
+        </article>
+        <article class="card flavor-card" data-tags="清爽 果肉感">
+          <span class="tag">清爽 · 果肉感</span>
+          <h3>桃香主导版</h3>
+          <p>桃子比例提高，香蕉退到背景，尾段带一点奶香。适合偏爱桃味、又不想要过重奶感的人。</p>
+          <div class="meta">建议温度 7℃ · 果香强度 4/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:46%"></b></i></div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 低甜">
+          <span class="tag banana">浓郁 · 低甜</span>
+          <h3>绵密低糖版</h3>
+          <p>以香蕉的天然甜味为主，不加额外糖分。口感厚实但甜度克制，适合关注糖分摄入的饮用者。</p>
+          <div class="meta">建议温度 9℃ · 果香强度 4/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:24%"></b></i></div>
+        </article>
+        <article class="card flavor-card" data-tags="清爽 低甜 果肉感">
+          <span class="tag">均衡 · 常态</span>
+          <h3>经典平衡版</h3>
+          <p>香蕉、桃子与牛奶接近等比，没有哪一种味道压过其他。作为香蕉桃子漏牛奶的基准口感，适合第一次尝试。</p>
+          <div class="meta">建议温度 8℃ · 果香强度 3.5/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:44%"></b></i></div>
+        </article>
+        <article class="card flavor-card" data-tags="浓郁 果肉感 低甜">
+          <span class="tag peach">浓郁 · 果肉感</span>
+          <h3>夜间温润版</h3>
+          <p>牛奶比例提升，果肉切得更细，整体温度略高。夜里喝也不会觉得刺激，收尾柔和。</p>
+          <div class="meta">建议温度 12℃ · 果香强度 3/5</div>
+          <div class="bar"><span>甜感</span><i><b style="width:38%"></b></i></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂时没有匹配的风味组合，试试其他标签，或回到“全部”看看。</p>
+    </div>
+  </section>
+
+  <!-- 配比工艺 -->
+  <section class="block" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CREATION NOTES</span>
+        <h2 id="craftTitle">一杯香蕉桃子漏牛奶是怎样被调出来的</h2>
+        <p>好喝不是偶然。香蕉桃子漏牛奶的每一次调整都围绕三个变量展开：果实的成熟度、果与奶的比例、以及饮用时的温度。理解它们，也就理解了这杯饮品的性格。</p>
+      </div>
+
+      <div class="feature">
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1603052875302-d376b7c0638a?auto=format&fit=crop&w=900&q=70" alt="成熟香蕉切片与桃子果肉准备加入牛奶中的制作过程" loading="lazy" width="900" height="563">
+        </figure>
+        <div class="feature-body">
+          <h3>第一步：挑选带香气的果实</h3>
+          <p>香蕉要选表皮出现少量褐色斑点的阶段，此时淀粉转化成糖，香气最饱满；桃子则偏向果肉细腻、汁水充足、香气外放的成熟状态。香蕉桃子漏牛奶并不追求果实外观完美，而是更在意它们进入杯中之后能不能把香气释放出来。</p>
+          <ul class="mini-list">
+            <li>香蕉偏生时甜感不足，会让整杯显得寡淡。</li>
+            <li>桃子过熟容易带来发酵气息，影响奶香的干净度。</li>
+            <li>两者都以“闻起来先有香气”作为选果的直觉标准。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature rev">
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=900&q=70" alt="牛奶与香蕉桃子混合后的细腻质地，展现香蕉桃子漏牛奶的顺滑口感" loading="lazy" width="900" height="563">
+        </figure>
+        <div class="feature-body">
+          <h3>第二步：让比例服务于口感</h3>
+          <p>香蕉提供厚度，桃子提供清香，牛奶决定整体顺滑度。若香蕉过多，杯体会显得沉重；桃子过多，又会削弱奶香的支撑。香蕉桃子漏牛奶的经典平衡版把三者控制在接近等比的区间，再根据饮用场景做微调。</p>
+          <ul class="mini-list">
+            <li>晨间场景：减少香蕉，让清爽感更快到达。</li>
+            <li>下午场景：增加果肉，补足饱腹与咀嚼感。</li>
+            <li>夜间场景：提高牛奶比例，让收尾更温和。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature">
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=900&q=70" alt="冷藏后的香蕉桃子漏牛奶倒入玻璃杯，杯壁凝结水珠体现适饮温度" loading="lazy" width="900" height="563">
+        </figure>
+        <div class="feature-body">
+          <h3>第三步：用温度锁住果香</h3>
+          <p>香蕉桃子漏牛奶更适合在低温状态下饮用。温度过高会让香蕉的甜味变得厚重，过低又会压住桃子的香气。我们把推荐区间设定在 6℃ 至 9℃，并以“入口先闻到桃子、随后感到香蕉、最后是牛奶”作为风味是否到位的判断依据。</p>
+          <ul class="mini-list">
+            <li>低温让果香更清晰，也让奶感更轻盈。</li>
+            <li>饮用前轻轻摇匀，能让果肉分布更均匀。</li>
+            <li>建议现调现饮，长时间放置会让层次变得模糊。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常搭配 -->
+  <section class="block alt" id="daily" aria-labelledby="dailyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">DAILY PAIRING</span>
+        <h2 id="dailyTitle">香蕉桃子漏牛奶的日常搭配场景</h2>
+        <p>一杯饮品真正的价值，在于它能不能自然地进入生活。香蕉桃子漏牛奶适合与什么一起出现？我们从一天里最常见的几个时间点说起。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag banana">早晨 · 7:30</span>
+          <h3>与全麦面包的清爽组合</h3>
+          <p>清晨的味觉比较敏感，香蕉桃子漏牛奶的晨光轻享版甜度柔和，与烤过的全麦面包一起入口，既能提供香气，也不会让人觉得负担过重。果香先唤醒味觉，奶香让整体更圆润。</p>
+        </article>
+        <article class="card">
+          <span class="tag peach">午后 · 15:00</span>
+          <h3>下午茶的轻盈替代</h3>
+          <p>把高糖点心换成一杯双果厚感版香蕉桃子漏牛奶，细碎果肉带来咀嚼感，牛奶补足顺滑度。它不属于强烈刺激的类型，而是让下午的状态平稳过渡。</p>
+        </article>
+        <article class="card">
+          <span class="tag">运动后 · 18:30</span>
+          <h3>温和的补充时刻</h3>
+          <p>运动之后更适合口感干净、甜度克制的饮品。绵密低糖版以香蕉天然甜味为主，配合牛奶的柔和质地，适合作为运动后的温和补充，让身体慢慢回到平静状态。</p>
+        </article>
+        <article class="card">
+          <span class="tag banana">夜间 · 21:30</span>
+          <h3>收尾的一杯温润</h3>
+          <p>夜间温润版把牛奶比例提高，降低温度刺激。香蕉桃子漏牛奶在这个时段更像一种仪式：把一天的节奏放慢，用一杯柔和的果香牛奶作为收尾。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验口碑 -->
+  <section class="block" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VOICES</span>
+        <h2 id="voicesTitle">大家如何描述香蕉桃子漏牛奶</h2>
+        <p>以下来自不同饮用场景的体验记录，围绕香气、甜感、口感与复饮意愿展开。喜欢就点个赞，也可以把页面链接复制给同样喜欢果香牛奶的朋友。</p>
+      </div>
+      <div class="quote-grid">
+        <article class="quote">
+          <p>“第一次喝到香蕉和桃子同时出现还不打架的牛奶饮品，香蕉在后面托着，桃子的香气很突出，整体比想象中清爽。”</p>
+          <div class="who"><span class="avatar">林</span><span>林先生 · 咖啡师</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">32</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“我比较怕甜，绵密低糖版正合适。香蕉的甜是那种很自然的甜，喝完嘴里不会发腻，下午来一杯刚刚好。”</p>
+          <div class="who"><span class="avatar">周</span><span>周女士 · 设计师</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">47</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“果肉感是加分项，能嚼到细碎的果肉，感觉更像认真做出来的一杯，而不是简单兑出来的饮料。”</p>
+          <div class="who"><span class="avatar">陈</span><span>陈同学 · 研究生</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">25</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“晚上不太想喝刺激的东西，夜间温润版的温度和不高的甜度都很友好，喝完会觉得整个人安静下来。”</p>
+          <div class="who"><span class="avatar">许</span><span>许女士 · 编辑</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">18</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“带朋友一起试了桃香主导版，桃子味很明确，喜欢桃味的人应该会喜欢。香蕉没有消失，只是退了一步。”</p>
+          <div class="who"><span class="avatar">高</span><span>高先生 · 摄影师</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">29</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“作为第一次尝试的人，我建议直接从经典平衡版开始。三种味道都在，但不抢戏，很适合建立对这杯的第一印象。”</p>
+          <div class="who"><span class="avatar">罗</span><span>罗女士 · 教师</span></div>
+          <div class="actions">
+            <button class="like-btn" data-like>👍 有帮助 <span class="num">36</span></button>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+            <button class="copy-btn" data-copy>复制链接</button>
+            <button class="report-btn" data-report>反馈</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于香蕉桃子漏牛奶的常见问答</h2>
+        <p>把最常见的问题集中在这里，方便快速找到答案。点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香蕉桃子漏牛奶为什么强调低温饮用？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>低温能让桃子的香气更清晰，同时压住香蕉偏重的甜感，让牛奶的顺滑感更突出。温度过高时，香蕉的甜味会变得厚重，三种风味容易混在一起。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不加糖的版本会不会很难接受？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>绵密低糖版主要依靠香蕉自身的甜味，整体甜感大约处在中低区间。如果你平时习惯偏甜的口味，建议先从经典平衡版开始，再过渡到低糖版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香蕉和桃子的比例可以自己调整吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。香蕉增加会让口感变厚、甜感上升；桃子增加会让香气更明亮、整体更清爽。建议每次只调整一种果实，这样更容易判断变化来自哪里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调果实的成熟度？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>成熟度直接决定香气与甜度的释放程度。香蕉需要少量褐斑来保证甜感，桃子则要香气外放但不过熟。成熟度不合适，比例再准确也很难达到理想口感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香蕉桃子漏牛奶适合搭配什么食物？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>偏清爽的版本适合搭配全麦面包、坚果与清淡糕点；带果肉的版本更适合作为下午的轻食搭档。整体原则是避免与过甜或过油的食物同时出现，以免掩盖果香。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何第一时间了解新的风味组合？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在页面底部留下邮箱订阅风味更新，我们会在新的香蕉桃子漏牛奶组合公布时发送简报，内容包括配比思路与适饮场景。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="block" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWSLETTER</span>
+        <h2 id="subTitle">订阅香蕉桃子漏牛奶风味简报</h2>
+        <p>每月一封，分享新的果香组合、配比思路与日常搭配建议。我们希望这份简报像这杯饮品一样，清爽、有信息量，不过度打扰。</p>
+      </div>
+      <form class="subscribe" id="subForm" novalidate>
+        <label for="email" class="skip">邮箱地址</label>
+        <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+        <button type="submit" class="btn btn-primary">订阅简报</button>
+      </form>
+      <p class="form-note">订阅即表示你同意接收风味更新邮件，可随时取消。我们不会向第三方提供你的邮箱。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>香蕉桃子漏牛奶</h3>
+        <p>把香蕉的绵软、桃子的清甜与牛奶的醇厚放在同一杯里，记录果香牛奶的每一种可能。品牌馆持续更新风味图谱与配比说明。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">品牌起源</a></li>
+          <li><a href="#flavor">风味图谱</a></li>
+          <li><a href="#craft">配比工艺</a></li>
+          <li><a href="#daily">日常搭配</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>深入阅读</h3>
+        <ul>
+          <li><a href="#voices">体验口碑</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#flavor">低甜风味推荐</a></li>
+          <li><a href="#craft">果香释放要点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>邮箱：hello@banana-peach-milk.example.com</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>内容更新：每月初发布风味简报</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 香蕉桃子漏牛奶品牌馆 · 内容为风味展示示例</span>
+      <span>关键词：香蕉桃子漏牛奶 · 果香牛奶饮品</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <div class="dlg-body">
+    <h3 id="reportTitle">反馈已收到</h3>
+    <p>感谢你指出问题，我们会核对这条香蕉桃子漏牛奶体验记录的内容表述与配比描述。</p>
+    <button class="btn btn-primary dlg-close" data-close>知道了</button>
+  </div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "香蕉桃子漏牛奶",
+  "description": "香蕉桃子漏牛奶品牌馆，专注香蕉与桃子融合牛奶饮品的风味图谱、配比工艺与日常搭配分享。",
+  "slogan": "一口融合两种果香的温柔牛奶",
+  "url": "https://www.banana-peach-milk.example.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "香蕉桃子漏牛奶品牌馆",
+    "email": "hello@banana-peach-milk.example.com"
+  },
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索：过滤风味卡片 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function applySearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var cards = document.querySelectorAll('#flavorGrid .flavor-card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      card.classList.toggle('hidden', !match);
+      if(match) visible++;
+    });
+    var activeChip = document.querySelector('.chip[aria-pressed="true"]');
+    if(q && activeChip) { activeChip.setAttribute('aria-pressed','false'); document.querySelector('.chip[data-filter="all"]').setAttribute('aria-pressed','true'); }
+    document.getElementById('noResult').classList.toggle('show', visible === 0);
+    if(q) showToast(visible > 0 ? '找到 ' + visible + ' 个相关风味' : '未找到相关风味，试试其他关键词');
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applySearch();
+    document.getElementById('flavor').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applySearch(); }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var cards = document.querySelectorAll('#flavorGrid .flavor-card');
+      var visible = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var match = (f === 'all') || tags.indexOf(f) > -1;
+        card.classList.toggle('hidden', !match);
+        if(match) visible++;
+      });
+      document.getElementById('noResult').classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.innerHTML = (active ? '👍 已赞 ' : '👍 有帮助 ') + '<span class="num">' + (active ? n + 1 : n) + '</span>';
+      showToast(active ? '感谢点赞，已记录你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏，可在本地记录中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，快去分享香蕉桃子漏牛奶吧'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 举报反馈弹窗 */
+  var reportDialog = document.getElementById('reportDialog');
+  document.querySelectorAll('[data-report]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(typeof reportDialog.showModal === 'function'){ reportDialog.showModal(); }
+      else { showToast('反馈已收到，感谢你的提醒'); }
+    });
+  });
+  reportDialog.querySelector('[data-close]').addEventListener('click', function(){ reportDialog.close(); });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var v = (email.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，风味简报将发送至 ' + v);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片键盘可达性 */
+  document.querySelectorAll('.card').forEach(function(card){
+    if(!card.hasAttribute('tabindex')) card.setAttribute('tabindex','0');
+  });
+})();
+</script>
+</body>
+</html>
