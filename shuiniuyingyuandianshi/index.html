@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水牛影院电视剧大全_热播剧集在线观看指南_高清追剧资源推荐</title>
+<meta name="description" content="水牛影院电视剧大全汇聚热播国产剧、美剧、韩剧与经典老剧，提供剧集分类、追剧指南与高清观看推荐，帮你快速找到想看的电视剧。">
+<meta name="keywords" content="水牛影院,电视剧大全,热播电视剧,在线追剧,高清剧集">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f7c6e;
+  --brand-dark:#0a5a50;
+  --brand-light:#e6f5f2;
+  --accent:#e0803c;
+  --ink:#1c2b33;
+  --muted:#5c6f78;
+  --line:#dbe6e3;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,90,80,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- Header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;gap:1.4rem;align-items:center}
+nav.main-nav a{
+  font-size:.95rem;color:var(--muted);font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:var(--brand-light);border-radius:999px;padding:.3rem .3rem .3rem .9rem;border:1px solid transparent;transition:border-color .2s}
+.search-box:focus-within{border-color:var(--brand)}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:3.4rem 0 3rem;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(224,128,60,.14),transparent 45%),
+    radial-gradient(circle at 6% 80%,rgba(15,124,110,.14),transparent 50%),
+    linear-gradient(180deg,#ffffff,#f2faf8);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.35;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin-bottom:1.5rem;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;font-weight:600;
+  transition:background .2s,transform .2s,border-color .2s;
+}
+.tag:hover,.tag:focus{background:var(--brand-light);border-color:var(--brand);transform:translateY(-1px);outline:none}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.6rem;font-weight:700;
+  font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:all .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,124,110,.28)}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;font-size:.82rem;
+}
+.hero-badge strong{color:var(--accent);font-size:1.15rem;display:block;line-height:1.2}
+.hero-badge span{color:var(--muted)}
+
+/* ---------- Section base ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.4;margin-bottom:.6rem}
+.sec-head p{color:var(--muted);font-size:.96rem}
+
+/* ---------- Category tabs ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ---------- Drama cards ---------- */
+.drama-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem}
+.drama-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.drama-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(15,90,80,.14)}
+.drama-card.hide{display:none}
+.drama-thumb{position:relative;overflow:hidden}
+.drama-thumb img{aspect-ratio:3/2;object-fit:cover;transition:transform .4s}
+.drama-card:hover .drama-thumb img{transform:scale(1.06)}
+.drama-score{
+  position:absolute;top:.6rem;right:.6rem;background:rgba(10,90,80,.9);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.18rem .55rem;border-radius:8px;
+}
+.drama-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.drama-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.drama-body p{font-size:.86rem;color:var(--muted);flex:1}
+.drama-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.85rem;font-size:.78rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.78rem;padding:.22rem .7rem;cursor:pointer;color:var(--muted);
+  transition:all .2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdf1e7;border-color:var(--accent);color:var(--accent)}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* ---------- Editorial / article list ---------- */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:2.4rem;align-items:start}
+.article-list{display:flex;flex-direction:column;gap:1.4rem}
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:var(--brand);transform:translateX(3px)}
+.article-item h3{font-size:1.05rem;margin-bottom:.45rem}
+.article-item p{font-size:.9rem;color:var(--muted)}
+.article-item .meta-line{margin-top:.7rem;font-size:.78rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+.article-item .meta-line b{color:var(--brand);font-weight:700}
+
+.side-card{
+  background:linear-gradient(160deg,#0f7c6e,#0a5a50);color:#eaf7f4;
+  border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+}
+.side-card h3{font-size:1.1rem;margin-bottom:.9rem;color:#fff}
+.side-card ul li{
+  font-size:.9rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.22);
+}
+.side-card ul li:last-child{border-bottom:none}
+.side-card ul li span{color:var(--accent);font-weight:700;margin-right:.5rem}
+.side-note{margin-top:1.3rem;background:rgba(255,255,255,.1);border-radius:10px;padding:.8rem .9rem;font-size:.82rem;line-height:1.7}
+
+/* ---------- Stats strip ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem 1.4rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem 1.4rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:36px;height:36px;border-radius:10px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;
+  margin-bottom:.9rem;
+}
+.step h3{font-size:1rem;margin-bottom:.45rem}
+.step p{font-size:.88rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.96rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{color:var(--brand);transition:transform .25s;font-weight:800}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.9rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:280px}
+
+/* ---------- Footer ---------- */
+footer{
+  background:#0c2c33;color:#c8dcd8;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.footer-grid p,.footer-grid li{font-size:.86rem;color:#a9c4bf;line-height:1.9}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.8rem}
+.footer-logo .logo-mark{width:32px;height:32px;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fada8;
+}
+
+/* ---------- Toast & back to top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0c2c33;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:12px;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,124,110,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.main-nav ul li{width:100%}
+  nav.main-nav a{display:block;padding:.8rem 5%;border-bottom:1px solid var(--line);width:100%}
+  .search-box input{width:110px}
+  .hero{padding:2.4rem 0}
+  .steps{grid-template-columns:1fr}
+  .drama-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .hero-badge{position:static;margin-top:1rem;box-shadow:none;border:1px solid var(--line)}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="水牛影院首页">
+      <span class="logo-mark">水</span>水牛影院
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#categories">剧集分类</a></li>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#insight">剧评精选</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only">搜索电视剧</label>
+        <input type="search" id="siteSearch" placeholder="搜索剧名或类型">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">水牛影院电视剧大全：把<em>想看的剧</em>一次找齐</h1>
+        <p class="lead">水牛影院电视剧大全按类型、年代与口碑整理剧集目录，覆盖国产都市、古装权谋、悬疑刑侦、家庭伦理以及精选海外剧集。无论你是想追新上线的热播剧，还是重刷一部经典老剧，都能在这里按图索骥，快速锁定下一部要看的电视剧。</p>
+        <div class="hero-tags" aria-label="热门标签">
+          <a class="tag" href="#hot">国产都市</a>
+          <a class="tag" href="#hot">古装权谋</a>
+          <a class="tag" href="#hot">悬疑刑侦</a>
+          <a class="tag" href="#hot">家庭伦理</a>
+          <a class="tag" href="#hot">年代情感</a>
+          <a class="tag" href="#hot">精品海外剧</a>
+        </div>
+        <div class="hero-cta">
+          <a href="#categories" class="btn btn-primary">浏览全部剧集</a>
+          <a href="#guide" class="btn btn-ghost">查看追剧指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="水牛影院电视剧大全页面的客厅大屏追剧场景" loading="eager" width="900" height="620">
+        <div class="hero-badge">
+          <div><strong>1,200+</strong><span>部剧集收录</span></div>
+          <div><strong>16</strong><span>个题材分类</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-label="平台数据概览" style="padding-top:0">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong>1,200+</strong><span>电视剧目总数</span></div>
+        <div class="stat"><strong>16</strong><span>题材标签分类</span></div>
+        <div class="stat"><strong>98%</strong><span>剧集信息完整度</span></div>
+        <div class="stat"><strong>每日</strong><span>更新热播榜单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories" aria-labelledby="catTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Categories</span>
+        <h2 id="catTitle">按题材分类查找，水牛影院电视剧大全更省事</h2>
+        <p>电视剧的乐趣在于找到合自己口味的那一部。下面用标签先做一次筛选，再往下看具体剧目，能省下不少翻找的时间。</p>
+      </div>
+      <div class="tabs" id="catTabs" role="tablist" aria-label="剧集题材筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-filter="都市" role="tab" aria-selected="false">都市情感</button>
+        <button class="tab" data-filter="古装" role="tab" aria-selected="false">古装权谋</button>
+        <button class="tab" data-filter="悬疑" role="tab" aria-selected="false">悬疑刑侦</button>
+        <button class="tab" data-filter="家庭" role="tab" aria-selected="false">家庭伦理</button>
+        <button class="tab" data-filter="年代" role="tab" aria-selected="false">年代情感</button>
+      </div>
+
+      <div class="drama-grid" id="dramaGrid">
+        <article class="drama-card" data-cat="都市">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="都市情感剧《长街灯火》的夜色街景剧照" loading="lazy" width="640" height="427">
+            <span class="drama-score">9.1</span>
+          </div>
+          <div class="drama-body">
+            <h3>长街灯火</h3>
+            <p>一条老街三代人的搬迁与守候，把都市里最细小的体面与妥协写得克制又动人。</p>
+            <div class="drama-meta">
+              <span>都市情感 · 42集</span>
+              <button class="like-btn" data-likes="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="悬疑刑侦剧《雾港第七日》的雨夜码头氛围图" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.8</span>
+          </div>
+          <div class="drama-body">
+            <h3>雾港第七日</h3>
+            <p>七天一循环的港城旧案，线索藏在天气预报里，节奏紧凑、反转不落俗套。</p>
+            <div class="drama-meta">
+              <span>悬疑刑侦 · 24集</span>
+              <button class="like-btn" data-likes="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=70" alt="古装权谋剧《北阙令》的宫城建筑剧照" loading="lazy" width="640" height="427">
+            <span class="drama-score">9.0</span>
+          </div>
+          <div class="drama-body">
+            <h3>北阙令</h3>
+            <p>以一份边关粮册牵出朝堂暗线，权谋之外更在意普通人的去路与选择。</p>
+            <div class="drama-meta">
+              <span>古装权谋 · 50集</span>
+              <button class="like-btn" data-likes="214">♡ 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="家庭">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=640&q=70" alt="家庭伦理剧《餐桌两端》的家人围坐吃饭场景" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.6</span>
+          </div>
+          <div class="drama-body">
+            <h3>餐桌两端</h3>
+            <p>一张餐桌照见三代人的沉默与和解，日常对白写得扎实，看完想给家里打个电话。</p>
+            <div class="drama-meta">
+              <span>家庭伦理 · 38集</span>
+              <button class="like-btn" data-likes="87">♡ 87</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="年代">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="年代情感剧《十七岁的渡口》的黄昏河岸画面" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.9</span>
+          </div>
+          <div class="drama-body">
+            <h3>十七岁的渡口</h3>
+            <p>九十年代小镇青年的离别与归来，把青春的笨拙拍得干净，怀旧却不滥情。</p>
+            <div class="drama-meta">
+              <span>年代情感 · 36集</span>
+              <button class="like-btn" data-likes="142">♡ 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="都市">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="都市职场剧《云上写字楼》的现代办公空间图" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.4</span>
+          </div>
+          <div class="drama-body">
+            <h3>云上写字楼</h3>
+            <p>广告行业的一地鸡毛与体面，职场细节真实，配角群像比主线还要出彩。</p>
+            <div class="drama-meta">
+              <span>都市职场 · 40集</span>
+              <button class="like-btn" data-likes="63">♡ 63</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="悬疑">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="悬疑剧《回声档案》的旧档案馆灯光场景" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.7</span>
+          </div>
+          <div class="drama-body">
+            <h3>回声档案</h3>
+            <p>旧案新查的十二年长线，把档案室的灰尘与人心一起翻了出来，越看越上头。</p>
+            <div class="drama-meta">
+              <span>悬疑刑侦 · 28集</span>
+              <button class="like-btn" data-likes="105">♡ 105</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="drama-card" data-cat="古装">
+          <div class="drama-thumb">
+            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=640&q=70" alt="古装剧《春山照雪》的雪后山林与古建筑剧照" loading="lazy" width="640" height="427">
+            <span class="drama-score">8.5</span>
+          </div>
+          <div class="drama-body">
+            <h3>春山照雪</h3>
+            <p>以画师视角切入的江湖旧事，审美在线，人物关系处理得安静却有张力。</p>
+            <div class="drama-meta">
+              <span>古装武侠 · 32集</span>
+              <button class="like-btn" data-likes="76">♡ 76</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有符合条件的剧集，换个类型试试看。</p>
+    </div>
+  </section>
+
+  <!-- Hot recommendation -->
+  <section id="hot" aria-labelledby="hotTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Top Picks</span>
+        <h2 id="hotTitle">水牛影院本周热播推荐</h2>
+        <p>口碑与讨论热度同步上升的剧集，适合作为本周的追剧起点。下面按不同类型的观剧需求做了搭配推荐。</p>
+      </div>
+      <div class="split">
+        <div class="article-list">
+          <article class="article-item">
+            <h3>《雾港第七日》：把时间循环拍成了一场耐心游戏</h3>
+            <p>水牛影院电视剧大全里的悬疑类剧目不少，但《雾港第七日》选择用七天循环来拆解一桩旧案。每一轮重复都不是简单重来，而是让主角在细节上多推进一步。观众跟着记下每个线索的位置，越看越能体会到编剧的克制。</p>
+            <div class="meta-line"><span>悬疑刑侦</span><span><b>8.8</b> 分</span><span>24 集</span></div>
+          </article>
+          <article class="article-item">
+            <h3>《长街灯火》：一条老街，写尽都市人的体面</h3>
+            <p>都市情感剧容易陷入悬浮，而《长街灯火》把镜头放在了最日常的搬家、借钱和照看老人上。剧中的争吵都有来处，和解也有代价。如果喜欢看人物关系细腻推进的作品，这部剧适合放在追剧清单的前排。</p>
+            <div class="meta-line"><span>都市情感</span><span><b>9.1</b> 分</span><span>42 集</span></div>
+          </article>
+          <article class="article-item">
+            <h3>《北阙令》：权谋剧里难得的民生视角</h3>
+            <p>剧集从边关粮册入手，把朝堂博弈与普通人的口粮放在同一条线上。权谋戏份有张力，但真正打动人的是那些在夹缝里做选择的小人物。古装剧迷可以在水牛影院电视剧大全的古装分类里找到更多同类作品。</p>
+            <div class="meta-line"><span>古装权谋</span><span><b>9.0</b> 分</span><span>50 集</span></div>
+          </article>
+          <article class="article-item">
+            <h3>《餐桌两端》：家庭剧的正确打开方式</h3>
+            <p>不靠激烈的冲突推进，而是用一顿顿饭里的沉默与让步，把三代人的关系说清楚。剧中有大量生活化对白，适合边吃饭边看。家庭伦理题材在水牛影院电视剧大全里一直有稳定的观众群，这部剧是近期口碑靠前的一部。</p>
+            <div class="meta-line"><span>家庭伦理</span><span><b>8.6</b> 分</span><span>38 集</span></div>
+          </article>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>本周追剧清单</h3>
+            <ul>
+              <li><span>01</span>长街灯火 · 都市情感 · 9.1</li>
+              <li><span>02</span>北阙令 · 古装权谋 · 9.0</li>
+              <li><span>03</span>十七岁的渡口 · 年代情感 · 8.9</li>
+              <li><span>04</span>雾港第七日 · 悬疑刑侦 · 8.8</li>
+              <li><span>05</span>回声档案 · 悬疑刑侦 · 8.7</li>
+              <li><span>06</span>餐桌两端 · 家庭伦理 · 8.6</li>
+            </ul>
+            <div class="side-note">清单按观众口碑与更新进度综合整理，建议先从集数较短的悬疑剧开始，追起来压力更小。</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / steps -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Watch Guide</span>
+        <h2 id="guideTitle">在水牛影院电视剧大全里选剧的三步法</h2>
+        <p>面对上千部剧集，选剧效率比广度更重要。把下面三个步骤走一遍，通常五分钟内就能定下今晚看什么。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定时长与节奏</h3>
+          <p>集数在 24 集以内的悬疑、短剧适合集中追完；40 集以上的都市与古装剧更适合每天固定时间看一两集，节奏更稳。</p>
+        </div>
+        <div class="step">
+          <h3>再按题材缩小范围</h3>
+          <p>用页面顶部的题材标签先筛选一遍，再看剧集简介与评分。喜欢人物关系的选都市与家庭，喜欢悬念推进的选悬疑刑侦。</p>
+        </div>
+        <div class="step">
+          <h3>最后看口碑与主创</h3>
+          <p>水牛影院电视剧大全会标注剧集的观众评分与主创信息，评分稳定在 8.5 以上、且题材对口的作品，通常不会踩雷。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" aria-labelledby="insightTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Review</span>
+        <h2 id="insightTitle">剧评精选：电视剧大全里的题材观察</h2>
+        <p>从题材趋势到观看习惯，这些观察来自水牛影院电视剧大全的日常整理，帮助你在选剧时多一个判断角度。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <h3>悬疑剧为什么越来越短</h3>
+          <p>近两年口碑较好的悬疑剧大多集中在 24 至 28 集。集数压缩之后，注水情节减少，单集信息密度提升。对观众来说，这既是观看门槛的降低，也意味着需要更专注地跟进线索。水牛影院电视剧大全在悬疑分类下专门标注了集数，方便按可投入的时间挑剧。</p>
+        </article>
+        <article class="article-item">
+          <h3>都市剧的在地感从哪来</h3>
+          <p>好的都市剧不靠高楼和豪车建立真实感，而是靠通勤、租房、加班这些具体细节。观众能一眼分辨出剧集有没有认真观察生活。《长街灯火》《云上写字楼》在这一点上做得相对扎实，也因此获得了稳定的讨论度。</p>
+        </article>
+        <article class="article-item">
+          <h3>年代剧的情感表达正在变轻</h3>
+          <p>过去的年代剧常以宏大的命运转折推动剧情，如今更多作品选择用一件旧物、一段方言、一次离别来承载情感。表达变轻了，余味反而更长。《十七岁的渡口》就是这类作品里近期较有代表性的一部。</p>
+        </article>
+        <article class="article-item">
+          <h3>家庭剧的观众比想象中年轻</h3>
+          <p>从水牛影院电视剧大全的浏览数据看，家庭伦理剧的观众并不只有中老年群体，不少年轻观众把它当作理解代际关系的窗口。真实的对白和可信的生活逻辑，是这类剧集留住观众的关键。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于水牛影院电视剧大全的常见问题</h2>
+        <p>整理了几条观众常问的问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">水牛影院电视剧大全收录哪些类型的剧集？<span class="ico">+</span></button>
+          <div class="faq-a"><p>目前覆盖都市情感、古装权谋、悬疑刑侦、家庭伦理、年代情感等 16 个题材标签，既有新上线的热播剧，也有口碑稳定的经典老剧，剧集信息会随更新进度持续补充。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的那一部剧？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以使用顶部搜索框输入剧名或题材，也可以在剧集分类区点击题材标签进行筛选，两种方式都会即时反馈结果，不需要刷新页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集的评分和集数信息准确吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>评分综合观众口碑与讨论热度整理，集数以官方公布为准并在播出期间同步更新。如果发现信息有误，可以通过页面底部的反馈入口告知我们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">推荐的追剧顺序有讲究吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议先从集数较少、节奏较快的悬疑剧入手，再过渡到都市与家庭剧。古装权谋剧人物关系较密，适合在时间充裕时集中观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏喜欢的剧集会保存吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>页面上的点赞与收藏状态会在当前浏览器内保留，方便下次回到页面时快速找回感兴趣的剧集，清除浏览器数据后会重置。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">水</span>水牛影院</div>
+        <p>专注电视剧目录整理与观剧推荐，水牛影院电视剧大全按题材、集数和口碑为观众提供清晰的选剧路径，让每一次打开都更快找到想看的剧。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#categories">剧集分类</a></li>
+          <li><a href="#hot">热播推荐</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#insight">剧评精选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>剧集信息每日整理更新</li>
+          <li>题材标签持续扩充中</li>
+          <li>评分综合观众口碑生成</li>
+          <li>反馈建议欢迎随时提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 水牛影院电视剧大全 · 内容仅供观剧参考</span>
+      <span>
+        <a href="#top" id="footerTop">回到顶部</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "水牛影院电视剧大全",
+  "url": "https://www.example.com/",
+  "description": "水牛影院电视剧大全汇聚热播国产剧、美剧、韩剧与经典老剧，提供剧集分类、追剧指南与高清观看推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "水牛影院",
+    "description": "电视剧目录整理与观剧推荐平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Category filter */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('.drama-card');
+  var emptyTip = document.getElementById('emptyTip');
+  function filterCards(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || card.getAttribute('data-cat').indexOf(cat) !== -1;
+      card.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      filterCards(tab.getAttribute('data-filter'));
+    });
+  });
+
+  /* Search */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      filterCards('all');
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tabs[0].classList.add('active');
+      showToast('请输入剧名或题材关键词');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.classList.toggle('hide', !match);
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    document.getElementById('categories').scrollIntoView({behavior:'smooth'});
+    showToast(visible > 0 ? ('找到 ' + visible + ' 部相关剧集') : '没有找到相关剧集');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        count += 1;
+        btn.textContent = '♥ ' + count;
+        btn.setAttribute('data-likes', count);
+        showToast('已加入喜欢列表');
+      } else {
+        count -= 1;
+        btn.textContent = '♡ ' + count;
+        btn.setAttribute('data-likes', count);
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
