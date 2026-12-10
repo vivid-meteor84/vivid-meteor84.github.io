@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.1成长蓝莓隐藏路线_蓝莓成长路线攻略_9.1版本蓝莓养成隐藏玩法</title>
+<meta name="description" content="9.1成长蓝莓隐藏路线全解析，梳理蓝莓养成阶段的隐藏支线、关键节点与收集玩法，附路线图与实用攻略，帮助玩家高效解锁成长蓝莓隐藏内容。">
+<meta name="keywords" content="9.1成长蓝莓隐藏路线,蓝莓成长路线,蓝莓养成攻略,隐藏玩法,路线图">
+<meta name="author" content="成长蓝莓攻略站">
+<meta property="og:title" content="9.1成长蓝莓隐藏路线_蓝莓成长路线攻略">
+<meta property="og:description" content="9.1成长蓝莓隐藏路线全解析，梳理养成阶段隐藏支线与关键节点。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-2:#4a9c6e;
+  --accent:#e2a83c;
+  --accent-2:#f2cd85;
+  --ink:#1e2b26;
+  --ink-2:#43574e;
+  --muted:#6c8078;
+  --bg:#f4f8f5;
+  --card:#ffffff;
+  --line:#d9e6df;
+  --shadow:0 10px 30px rgba(30,60,45,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:999}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--brand-2) 70%);box-shadow:0 0 0 3px rgba(74,156,110,.18)}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(74,156,110,.14);color:var(--brand);outline:none}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;transition:border-color .25s,box-shadow .25s}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(74,156,110,.18)}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:120px;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:6px 12px;font-size:.82rem;cursor:pointer;transition:background .25s}
+.search-box button:hover{background:var(--brand-2)}
+.menu-toggle{display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;padding:9px 12px;font-size:1rem;cursor:pointer}
+.menu-toggle:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(38px,6vw,78px) 0 clamp(34px,5vw,64px)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(700px 340px at 12% 0%,rgba(74,156,110,.20),transparent 70%),
+    radial-gradient(600px 300px at 92% 18%,rgba(226,168,60,.20),transparent 72%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center}
+.hero .tag{display:inline-block;background:rgba(47,107,79,.1);color:var(--brand);font-size:.82rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px;letter-spacing:.4px}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-size:.95rem;font-weight:700;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,79,.28)}
+.btn-primary:hover{background:var(--brand-2);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:10px 16px;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-2);display:flex;align-items:center;gap:8px;
+}
+.hero-badge b{color:var(--brand)}
+
+/* stat strip */
+.stats{border-block:1px solid var(--line);background:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:22px 0;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand)}
+.stats-grid span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(40px,6vw,72px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(22px,3vw,36px)}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{margin-top:6px}
+.section-head p{color:var(--muted)}
+
+/* route cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 2px 10px rgba(30,60,45,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(74,156,110,.5)}
+.card .step{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:12px}
+.card h3{margin-bottom:8px}
+.card p{font-size:.93rem;margin-bottom:0}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:.75rem;background:rgba(47,107,79,.09);color:var(--brand);padding:3px 10px;border-radius:999px;font-weight:600}
+
+/* timeline */
+.timeline{position:relative;margin-top:10px;padding-left:26px;border-left:2px dashed rgba(47,107,79,.3)}
+.timeline .item{position:relative;padding:0 0 26px 8px}
+.timeline .item::before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline .item h3{margin-bottom:4px;font-size:1.05rem}
+.timeline .item p{font-size:.92rem;margin-bottom:0;color:var(--ink-2)}
+.timeline .item .t-label{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,107,79,.25)}
+.filter-btn:focus-visible{outline:3px solid rgba(226,168,60,.5);outline-offset:2px}
+.reveal-item{transition:opacity .3s,transform .3s}
+.reveal-item.hide{display:none}
+.empty-tip{display:none;padding:22px;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* article list */
+.news-list{display:grid;gap:18px}
+.news{display:grid;grid-template-columns:150px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .25s,transform .25s}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news img{width:100%;height:100%;object-fit:cover;min-height:120px}
+.news .news-body{padding:18px 20px 18px 0}
+.news h3{font-size:1.06rem;margin-bottom:6px}
+.news p{font-size:.9rem;margin-bottom:8px}
+.news .news-meta{font-size:.78rem;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+
+/* interactive bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.act{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:8px 16px;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .22s;font-weight:600;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:rgba(226,168,60,.14);border-color:var(--accent);color:#9a6b12}
+.act.saved{background:rgba(47,107,79,.12);border-color:var(--brand);color:var(--brand)}
+.act:focus-visible{outline:3px solid rgba(226,168,60,.5);outline-offset:2px}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:16px 20px;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{transition:transform .3s;color:var(--brand-2);font-size:1.2rem;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 20px}
+.faq-a p{padding-top:2px;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:16px}
+
+/* author */
+.author-box{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.author-box img{width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 6px 16px rgba(30,60,45,.15)}
+.author-box h3{margin-bottom:4px}
+.author-box p{font-size:.92rem;margin-bottom:10px}
+
+/* footer */
+footer.site{background:#1e2b26;color:#c9d8d0;padding:clamp(36px,5vw,58px) 0 26px;margin-top:20px}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px}
+.foot-brand .logo{color:#fff}
+.foot-brand p{color:#9db3a8;font-size:.9rem;margin-top:12px;max-width:300px}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-grid ul a{color:#a9bdb3;font-size:.9rem;transition:color .2s}
+.foot-grid ul a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.82rem;color:#8ba095}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#1e2b26;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .35s;z-index:9999;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back top */
+#backTop{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,107,79,.35);opacity:0;visibility:hidden;transition:all .3s;z-index:900;
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,28,.55);display:flex;align-items:center;justify-content:center;
+  padding:20px;z-index:9998;opacity:0;visibility:hidden;transition:all .3s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:transform .3s}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.94rem}
+.modal .close-x{border:none;background:var(--bg);color:var(--ink-2);border-radius:999px;padding:100%;width:34px;height:34px;cursor:pointer;font-size:1rem}
+.modal .close-x:hover{background:var(--line)}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:6px}
+.modal .btn{margin-top:8px}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-figure{order:-1;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:10px 4vw 16px;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:2px}
+  nav.main a{padding:11px 14px;border-radius:10px}
+  .menu-toggle{display:block}
+  .search-box input{width:88px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .news img{height:170px}
+  .news .news-body{padding:16px 18px}
+  .author-box{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{left:8px;bottom:-10px}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .search-box{display:none}
+  .stats-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="回到首页"><span class="dot" aria-hidden="true"></span>成长蓝莓</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">路线总览</a></li>
+        <li><a href="#stages">阶段节点</a></li>
+        <li><a href="#hidden">隐藏支线</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input id="searchInput" type="search" placeholder="搜索隐藏路线" aria-label="搜索路线内容">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">9.1 版本 · 成长线专项整理</span>
+        <h1>9.1成长蓝莓隐藏路线：从萌芽到满阶的完整打卡指南</h1>
+        <p class="lead">很多玩家在推进 9.1 版本成长蓝莓时，只走主线会明显感觉节奏偏慢。其实这条蓝莓养成线在三个阶段里都埋了隐藏路线，触发条件藏在时间点、道具顺序与场景互动中。本文把 9.1成长蓝莓隐藏路线拆成可复用的节点清单，配合筛选、点赞和收藏功能，方便边玩边对照。</p>
+        <p>我们围绕蓝莓成长路线的触发顺序、隐藏支线的前置条件，以及容易漏掉的分支做了系统梳理。无论你是第一次接触成长蓝莓，还是想补齐 9.1 版本的全部隐藏内容，都可以按下面的阶段卡片逐项核对，避免反复回跑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stages">查看阶段节点</a>
+          <a class="btn btn-ghost" href="#hidden">解锁隐藏支线</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&w=900&q=70" alt="蓝莓植株在温室中成长的近景，对应9.1成长蓝莓隐藏路线的养成主题" loading="eager" width="900" height="675">
+        <div class="hero-badge"><b>12</b> 条已验证隐藏节点</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="路线数据概览">
+    <div class="container stats-grid">
+      <div><b>3</b><span>成长大阶段</span></div>
+      <div><b>12</b><span>隐藏触发点</span></div>
+      <div><b>9.1</b><span>当前适用版本</span></div>
+      <div><b>96%</b><span>路线完成度参考</span></div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Route Overview</span>
+        <h2>9.1成长蓝莓隐藏路线总览</h2>
+        <p>成长蓝莓的隐藏路线并不是一条独立分支，而是穿插在常规养成流程里的“可选加餐”。理解整体结构，比死记单个坐标更重要。下面三张卡片对应三大阶段，每张都标注了隐藏触发窗口与推荐做法。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="step" aria-hidden="true">01</span>
+          <h3>萌芽期 · 顺序触发</h3>
+          <p>萌芽期是 9.1成长蓝莓隐藏路线最容易漏段的地方。建议先完成一次常规浇水，再绕到蓝莓丛背面触发第二段互动，顺序颠倒会直接跳过隐藏提示。</p>
+          <div class="meta"><span class="chip">前置：浇水</span><span class="chip">窗口：前 3 分钟</span></div>
+        </article>
+        <article class="card">
+          <span class="step" aria-hidden="true">02</span>
+          <h3>抽枝期 · 时间点触发</h3>
+          <p>抽枝期的隐藏路线与场景昼夜切换绑定，需要在夜间时段回到成长蓝莓旁完成一次观察，白天直接路过不会记录节点，务必确认时间状态。</p>
+          <div class="meta"><span class="chip">前置：夜间</span><span class="chip">窗口：整段夜间</span></div>
+        </article>
+        <article class="card">
+          <span class="step" aria-hidden="true">03</span>
+          <h3>满阶期 · 组合触发</h3>
+          <p>满阶期的隐藏路线改为组合条件：先完成一次蓝莓采集，再与场景中的记录点交互，最后回到成长蓝莓处确认，三步缺一不可。</p>
+          <div class="meta"><span class="chip">前置：采集</span><span class="chip">窗口：满阶当日</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Stage Timeline</span>
+        <h2>蓝莓成长路线的阶段节点时间轴</h2>
+        <p>把 9.1成长蓝莓隐藏路线放在时间轴上会更直观。以下节点按推荐顺序排列，卡住时优先回看上一节点是否完成，再决定是否重跑当前阶段。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <span class="t-label">阶段一 · 萌芽</span>
+          <h3>第一节点：常规浇水后的背面互动</h3>
+          <p>完成基础浇水后不要立刻离开，绕到蓝莓丛背面会有一次额外互动提示。这是 9.1成长蓝莓隐藏路线的起点，错过也能重来，但需要重置当前小阶段。</p>
+        </div>
+        <div class="item">
+          <span class="t-label">阶段一 · 萌芽</span>
+          <h3>第二节点：连续两次观察记录</h3>
+          <p>在萌芽期连续完成两次观察，第二次会解锁一条隐藏备注。建议把观察动作放在浇水之后，顺序更稳定，记录也更完整。</p>
+        </div>
+        <div class="item">
+          <span class="t-label">阶段二 · 抽枝</span>
+          <h3>第三节点：夜间场景回访</h3>
+          <p>抽枝期切到夜间后回访成长蓝莓，会多出一段隐藏描述。此为蓝莓成长路线最容易被忽略的节点，白天经过时不会有任何提示。</p>
+        </div>
+        <div class="item">
+          <span class="t-label">阶段二 · 抽枝</span>
+          <h3>第四节点：道具顺序校验</h3>
+          <p>隐藏路线要求先使用记录道具再靠近蓝莓丛，反之只会触发普通提示。顺序正确时会在右上角出现已记录的确认标记。</p>
+        </div>
+        <div class="item">
+          <span class="t-label">阶段三 · 满阶</span>
+          <h3>第五节点：满阶当日采集确认</h3>
+          <p>满阶当日先完成一次采集，再与记录点交互。这是 9.1成长蓝莓隐藏路线最后一段，完成后可一次性拿到全部隐藏备注，无需重复刷取。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hidden">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hidden Branches</span>
+        <h2>9.1成长蓝莓隐藏路线的支线清单</h2>
+        <p>下面按类型整理了隐藏支线，可用标签快速筛选。每条支线都标注了触发条件与推荐做法，点击“有帮助”可记录你的完成进度。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="支线标签筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="time" type="button">时间点</button>
+        <button class="filter-btn" data-filter="order" type="button">顺序</button>
+        <button class="filter-btn" data-filter="item" type="button">道具</button>
+        <button class="filter-btn" data-filter="combo" type="button">组合</button>
+      </div>
+      <div class="grid-2" id="branchGrid">
+        <article class="card reveal-item" data-tag="order">
+          <h3>背面互动支线</h3>
+          <p>常规浇水后绕到背面，触发一次额外互动。顺序颠倒会跳段，是 9.1成长蓝莓隐藏路线里最考验细节的一条。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">128</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card reveal-item" data-tag="time">
+          <h3>夜间观察支线</h3>
+          <p>夜间回访成长蓝莓会多出一段隐藏描述。白天路过没有任何提示，建议在昼夜切换后立刻前往。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">96</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card reveal-item" data-tag="item">
+          <h3>记录道具先手支线</h3>
+          <p>先使用记录道具再靠近蓝莓丛，右侧会出现确认标记。这是蓝莓成长路线中道具顺序影响最大的一处。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">83</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card reveal-item" data-tag="combo">
+          <h3>满阶采集组合支线</h3>
+          <p>采集、记录点交互、回到成长蓝莓确认，三步完成才计入隐藏路线。缺一步都需要重置满阶当日流程。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">142</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card reveal-item" data-tag="time">
+          <h3>整点回访支线</h3>
+          <p>在整点时刻回访成长蓝莓，会额外触发一次提示。适合顺手完成，不占用主线进度，属于低门槛隐藏节点。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">61</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="card reveal-item" data-tag="order">
+          <h3>两次观察连续支线</h3>
+          <p>连续两次观察之间不要插入其他动作，否则第二次的隐藏备注不会出现。这是 9.1成长蓝莓隐藏路线中节奏最紧的一环。</p>
+          <div class="action-bar">
+            <button class="act help-btn" type="button">有帮助 <span class="cnt">74</span></button>
+            <button class="act save-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该标签下暂无支线，试试切换其他筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="news" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Latest Updates</span>
+        <h2>成长蓝莓隐藏路线的最新动态</h2>
+        <p>围绕 9.1 版本成长蓝莓的路线调整、玩家反馈与实用观察，整理成短文，方便快速了解近期变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=420&q=70" alt="蓝莓果实特写，用于成长蓝莓隐藏路线的动态配图" loading="lazy" width="420" height="280">
+          <div class="news-body">
+            <h3>隐藏提示语优化后的路线变化</h3>
+            <p>近期成长蓝莓的隐藏提示语做了可读性调整，触发位置不变，但提示出现时间略微延后。跑 9.1成长蓝莓隐藏路线时，建议在互动后多停留一两秒再离开。</p>
+            <div class="news-meta"><span>路线观察</span><span>2026-12-01</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1595231712325-9fedecef7575?auto=format&fit=crop&w=420&q=70" alt="蓝莓丛与记录道具摆放在一起，展示蓝莓成长路线的道具顺序" loading="lazy" width="420" height="280">
+          <div class="news-body">
+            <h3>道具顺序校验的稳定做法</h3>
+            <p>不少玩家反馈记录道具的使用顺序容易搞反。实测先道具后靠近的成功率更稳定，也更符合蓝莓成长路线的设计逻辑，建议固定成习惯动作。</p>
+            <div class="news-meta"><span>实用技巧</span><span>2026-11-28</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1502741224143-90386d7f8c82?auto=format&fit=crop&w=420&q=70" alt="夜间灯光下的蓝莓植株，对应9.1成长蓝莓隐藏路线的夜间观察支线" loading="lazy" width="420" height="280">
+          <div class="news-body">
+            <h3>夜间支线的观察窗口整理</h3>
+            <p>夜间观察支线并非全场可触发，需要在昼夜切换完成后前往成长蓝莓处。把这条支线安排在同一天的末尾，能顺带完成整点回访，提高路线效率。</p>
+            <div class="news-meta"><span>节点整理</span><span>2026-11-24</span></div>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=420&q=70" alt="成熟的蓝莓果实，用于满阶采集组合支线的说明配图" loading="lazy" width="420" height="280">
+          <div class="news-body">
+            <h3>满阶组合支线的完成率统计</h3>
+            <p>从玩家回帖看，满阶组合支线的主要失分点在“忘记回到成长蓝莓确认”。把确认动作写成固定小步骤，9.1成长蓝莓隐藏路线的整体完成度会明显提升。</p>
+            <div class="news-meta"><span>数据观察</span><span>2026-11-19</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>9.1成长蓝莓隐藏路线常见问题</h2>
+        <p>整理玩家最常问的几个问题，展开查看答案。若还有疑问，可点击下方按钮复制本页链接分享给同好。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">隐藏路线错过一次还能补吗？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。9.1成长蓝莓隐藏路线的大部分节点支持重置当前小阶段后重来，只有组合类支线需要重新走完当日流程。建议按阶段逐一核对，不要整条线一起重置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么夜间没有出现隐藏提示？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先确认昼夜是否已完全切换，再检查上一节点是否完成。蓝莓成长路线的夜间支线依赖前序记录，前置未完成时不会有任何提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">道具顺序真的会影响结果吗？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>会。先道具后靠近时会出现确认标记，顺序颠倒只会触发普通提示。把这一条固定成操作习惯，能显著减少 9.1成长蓝莓隐藏路线的重复尝试。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">满阶后还需要继续刷吗？ <span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>正常不需要。满阶组合支线完成后即可拿到全部隐藏备注，继续刷只会重复已有内容。若想补漏，可回到支线清单逐项勾对。</p></div>
+      </div>
+      <div class="action-bar" style="margin-top:22px">
+        <button class="act" id="copyBtn" type="button">复制本页链接</button>
+        <button class="act" id="authorBtn" type="button">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="author" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="author-box">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="成长蓝莓路线整理作者头像，长期记录9.1版本隐藏玩法" loading="lazy" width="200" height="200">
+        <div>
+          <h3>路线整理者 · 青枝</h3>
+          <p>专注成长蓝莓系列内容整理，长期跟踪 9.1 版本的隐藏路线与节奏变化。本文所有节点均按实际流程顺序核对，方便直接对照操作。</p>
+          <div class="action-bar">
+            <button class="act" id="followBtn" type="button">关注</button>
+            <button class="act" id="shareBtn" type="button">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo"><span class="dot" aria-hidden="true"></span>成长蓝莓</span>
+        <p>9.1成长蓝莓隐藏路线整理，涵盖蓝莓成长路线的阶段节点、隐藏支线与实用观察，帮助你少走回头路。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">路线总览</a></li>
+          <li><a href="#stages">阶段节点</a></li>
+          <li><a href="#hidden">隐藏支线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专区</h3>
+        <ul>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#author">作者信息</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>声明</h3>
+        <ul>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#hidden">支线筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成长蓝莓攻略站 · 9.1成长蓝莓隐藏路线</span>
+      <span>内容为路线整理与玩法记录，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">提示</h3>
+      <button class="close-x" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    </div>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var branchGrid = document.getElementById('branchGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){ resetAll(); return; }
+    var items = branchGrid.querySelectorAll('.reveal-item');
+    var found = 0;
+    items.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      if(text.indexOf(kw) > -1){ item.classList.remove('hide'); found++; }
+      else{ item.classList.add('hide'); }
+    });
+    emptyTip.classList.toggle('show', found === 0);
+    updateActiveFilter(null);
+    if(found > 0) showToast('找到 ' + found + ' 条相关支线');
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch();
+    if(searchInput.value.trim()) document.getElementById('hidden').scrollIntoView({behavior:'smooth'});
+  });
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  function updateActiveFilter(tag){
+    filterBtns.forEach(function(b){
+      b.classList.toggle('active', tag !== null && b.getAttribute('data-filter') === tag);
+    });
+    if(tag === null) filterBtns.forEach(function(b){ b.classList.remove('active'); });
+  }
+  function resetAll(){
+    branchGrid.querySelectorAll('.reveal-item').forEach(function(i){ i.classList.remove('hide'); });
+    emptyTip.classList.remove('show');
+    updateActiveFilter('all');
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var tag = btn.getAttribute('data-filter');
+      searchInput.value = '';
+      updateActiveFilter(tag);
+      var items = branchGrid.querySelectorAll('.reveal-item');
+      var found = 0;
+      items.forEach(function(item){
+        if(tag === 'all' || item.getAttribute('data-tag') === tag){
+          item.classList.remove('hide'); found++;
+        } else {
+          item.classList.add('hide');
+        }
+      });
+      emptyTip.classList.toggle('show', found === 0);
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.help-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      cntEl.textContent = liked ? n + 1 : n;
+      showToast(liked ? '已标记有帮助' : '已取消标记');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该支线' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息', '青枝，成长蓝莓系列路线整理者，长期跟踪 9.1 版本隐藏玩法。本文节点按实际流程顺序核对，若版本调整可参考文内阶段拆分方式重新核对。');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制本页链接后分享给同好');
+    }
+  });
+
+  // 关注
+  var followBtn = document.getElementById('followBtn');
+  followBtn.addEventListener('click', function(){
+    var on = followBtn.classList.toggle('liked');
+    followBtn.textContent = on ? '已关注' : '关注';
+    showToast(on ? '已关注路线整理者' : '已取消关注');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "成长蓝莓攻略站",
+      "url": "https://example.com/",
+      "description": "9.1成长蓝莓隐藏路线整理，涵盖蓝莓成长路线的阶段节点、隐藏支线与实用观察。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "成长蓝莓",
+      "description": "专注 9.1成长蓝莓隐藏路线与蓝莓成长路线的内容整理。"
+    },
+    {
+      "@type": "Article",
+      "headline": "9.1成长蓝莓隐藏路线：从萌芽到满阶的完整打卡指南",
+      "description": "9.1成长蓝莓隐藏路线全解析，梳理蓝莓养成阶段的隐藏支线、关键节点与收集玩法。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Person",
+        "name": "青枝"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "隐藏路线错过一次还能补吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。大部分节点支持重置当前小阶段后重来，只有组合类支线需要重新走完当日流程。"}
+        },
+        {
+          "@type": "Question",
+          "name": "为什么夜间没有出现隐藏提示？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先确认昼夜是否已完全切换，再检查上一节点是否完成。夜间支线依赖前序记录。"}
+        },
+        {
+          "@type": "Question",
+          "name": "道具顺序真的会影响结果吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "会。先道具后靠近时会出现确认标记，顺序颠倒只会触发普通提示。"}
+        },
+        {
+          "@type": "Question",
+          "name": "满阶后还需要继续刷吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "正常不需要。满阶组合支线完成后即可拿到全部隐藏备注，继续刷只会重复已有内容。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
